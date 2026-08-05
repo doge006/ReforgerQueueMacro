@@ -4,11 +4,9 @@ Having to actually try to get into a queue sucks.. this AutoHotkey script is the
 
 ### How it works
 1. Press join button
-
 2. Look for red "Full Server" text
     1. If present, click cancel button
     2. If not present, stop script
-
 3. Repeat
 
 ## Requirements
@@ -41,7 +39,6 @@ Press the following keys when hovering over the repsective location:
 `F9` - Start/stop the script
 
 > After you calibrate, you should only need to start it (F9), the config.ini file will remember the saved positions of the buttons/text
-
 > If you change anything that would result in the colors of your monitor or the buttons/UI being in slightly different places, you will need to recalibrate.
 
-If the red color set is not detected, the script will assume you are in the queue, make a beep sound, and stop.
+If the red color set is not detected, the script will assume you are in the queue, make a sound, and stop.
